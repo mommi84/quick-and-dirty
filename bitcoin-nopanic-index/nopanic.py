@@ -153,23 +153,25 @@ def make_plots(r, rs, bands, idx, fc, tag):
     if "bottom" in fc:
         end = max(end, pd.Timestamp(fc["bottom"]["slow"]["date"]) + pd.Timedelta(days=60))
     tt = pd.date_range(w.index[0], end, freq="W")
-    fig, ax = plt.subplots(figsize=(14, 4.2), dpi=150)
-    ax.plot(w.index, w.values, lw=2, label="BTC / MA(365), 7-day mean")
-    for k, ls in [("original", "--"), ("refit", ":")]:
-        if k in bands:
-            u = pd.Series(bands[k][0](years(tt)), tt)
-            u = u[u > FLOOR * 0.98]
-            ax.plot(u.index, u.values, ls, color="#ff4444", lw=2, label=f"upper band ({k}, meets floor {fc['bands'][k]['collapse_date'][:7]})")
-    ax.plot([tt[0], tt[-1]], [FLOOR, FLOOR], "--", color="#ff4444", lw=2)
-    if "bottom" in fc:
-        for k, m in [("fast", "v"), ("mean", "o"), ("slow", "^")]:
-            b = fc["bottom"][k]
-            ax.plot(pd.Timestamp(b["date"]), FLOOR, m, color="black", ms=7,
-                    label=f"potential bottom ({k}): {b['date']}, ${b['price']:,.0f}")
-    ax.set_yscale("log"); ax.set_xlim(w.index[0], tt[-1])
-    ax.legend(loc="upper right", fontsize=8, ncol=2)
-    ax.set_title(f"Bitcoin price relative to MA(365) — as of {fc['asof']}")
-    fig.tight_layout(); fig.savefig(os.path.join(HERE, f"btc-over-ma365{tag}.png")); plt.close(fig)
+    for scale, suffix in [("log", ""), ("linear", "-linear")]:
+        fig, ax = plt.subplots(figsize=(14, 4.2), dpi=150)
+        ax.plot(w.index, w.values, lw=2, label="BTC / MA(365), 7-day mean")
+        for k, ls in [("original", "--"), ("refit", ":")]:
+            if k in bands:
+                u = pd.Series(bands[k][0](years(tt)), tt)
+                u = u[u > FLOOR * 0.98]
+                ax.plot(u.index, u.values, ls, color="#ff4444", lw=2, label=f"upper band ({k}, meets floor {fc['bands'][k]['collapse_date'][:7]})")
+        ax.plot([tt[0], tt[-1]], [FLOOR, FLOOR], "--", color="#ff4444", lw=2)
+        if "bottom" in fc:
+            for k, m in [("fast", "v"), ("mean", "o"), ("slow", "^")]:
+                b = fc["bottom"][k]
+                ax.plot(pd.Timestamp(b["date"]), FLOOR, m, color="black", ms=7,
+                        label=f"potential bottom ({k}): {b['date']}, ${b['price']:,.0f}")
+        ax.set_yscale(scale); ax.set_xlim(w.index[0], tt[-1])
+        if scale == "linear": ax.set_ylim(0, None)
+        ax.legend(loc="upper right", fontsize=8, ncol=2)
+        ax.set_title(f"Bitcoin price relative to MA(365) — as of {fc['asof']}")
+        fig.tight_layout(); fig.savefig(os.path.join(HERE, f"btc-over-ma365{suffix}{tag}.png")); plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(7, 2.2), dpi=150)
     for k, ls in [("original", "-"), ("refit", ":")]:
