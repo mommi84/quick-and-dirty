@@ -1,0 +1,73 @@
+{
+  "line (least squares)": {
+    "params": [
+      5.3465,
+      -0.4936
+    ],
+    "upper_now": 0.942,
+    "index_now": 67.3,
+    "meets_floor": "2027-12-22",
+    "rms_log_resid": 0.084,
+    "switch_final": 71266,
+    "switch_maxdd": "-36%",
+    "trades": [
+      "SELL 2021-01-07 $36,860",
+      "BUY 2022-06-16 $22,551",
+      "SELL 2023-12-10 $43,709"
+    ]
+  },
+  "exp → floor": {
+    "params": [
+      4.4549,
+      0.1783
+    ],
+    "upper_now": 1.328,
+    "index_now": 38.7,
+    "meets_floor": "never",
+    "rms_log_resid": 0.154,
+    "switch_final": 101437,
+    "switch_maxdd": "-58%",
+    "trades": [
+      "SELL 2021-02-22 $57,488",
+      "BUY 2022-05-15 $30,075"
+    ]
+  },
+  "exp → fitted asymptote": {
+    "params": [
+      -4.1636,
+      9.5052,
+      0.0681
+    ],
+    "upper_now": 1.014,
+    "index_now": 59.2,
+    "meets_floor": "2028-09-13",
+    "rms_log_resid": 0.006,
+    "switch_final": 65565,
+    "switch_maxdd": "-58%",
+    "trades": [
+      "SELL 2021-01-07 $36,860",
+      "BUY 2022-05-17 $29,834"
+    ]
+  },
+  "parabola": {
+    "params": [
+      5.3872,
+      -0.648,
+      0.0178
+    ],
+    "upper_now": 1.019,
+    "index_now": 58.7,
+    "meets_floor": "2028-12-13",
+    "rms_log_resid": 0.01,
+    "switch_final": 65565,
+    "switch_maxdd": "-58%",
+    "trades": [
+      "SELL 2021-01-07 $36,860",
+      "BUY 2022-05-17 $29,834"
+    ]
+  },
+  "buy & hold": {
+    "final": 53150,
+    "maxdd": "-77%"
+  }
+}
