@@ -1,0 +1,252 @@
+{
+  "period": "2021-01-01 → 2026-12-04",
+  "refits": [
+    "2021-01-09",
+    "2024-03-05",
+    "2026-08-24"
+  ],
+  "strategies": {
+    "buy & hold": {
+      "final": 53150,
+      "total_return": "+83%",
+      "cagr": "+10.8%",
+      "max_drawdown": "-77%",
+      "trades": 0
+    },
+    "switch: sell ≥90, buy ≤10": {
+      "final": 102806,
+      "total_return": "+255%",
+      "cagr": "+23.8%",
+      "max_drawdown": "-36%",
+      "trades": 3
+    },
+    "switch: sell ≥95, buy ≤5": {
+      "final": 131131,
+      "total_return": "+352%",
+      "cagr": "+29.0%",
+      "max_drawdown": "-36%",
+      "trades": 3
+    },
+    "switch: sell ≥80, buy ≤20": {
+      "final": 39637,
+      "total_return": "+37%",
+      "cagr": "+5.4%",
+      "max_drawdown": "-67%",
+      "trades": 3
+    },
+    "switch: sell ≥100, buy ≤15": {
+      "final": 71807,
+      "total_return": "+148%",
+      "cagr": "+16.6%",
+      "max_drawdown": "-67%",
+      "trades": 3
+    },
+    "proportional: weight = 1 − index/100": {
+      "final": 40929,
+      "total_return": "+41%",
+      "cagr": "+6.0%",
+      "max_drawdown": "-68%",
+      "trades": 447
+    },
+    "plain DCA": {
+      "spent": 30900,
+      "btc": 0.7145,
+      "avg_cost": 43250,
+      "value_now": 37973,
+      "multiple": 1.23
+    },
+    "index-weighted DCA": {
+      "spent": 29143,
+      "btc": 0.8481,
+      "avg_cost": 34361,
+      "value_now": 45078,
+      "multiple": 1.55
+    }
+  },
+  "bottom_forecasts": [
+    {
+      "asof": "2022-01-01",
+      "predicted_date": "2022-06-25",
+      "predicted_price": 16626,
+      "actual_low": 18507,
+      "actual_low_date": "2022-09-22",
+      "ratio_min_near_date": 0.437,
+      "resolved": true
+    },
+    {
+      "asof": "2022-02-01",
+      "predicted_date": "2022-06-29",
+      "predicted_price": 16358,
+      "actual_low": 18507,
+      "actual_low_date": "2022-09-22",
+      "ratio_min_near_date": 0.437,
+      "resolved": true
+    },
+    {
+      "asof": "2022-03-01",
+      "predicted_date": "2022-06-29",
+      "predicted_price": 17113,
+      "actual_low": 18507,
+      "actual_low_date": "2022-09-22",
+      "ratio_min_near_date": 0.437,
+      "resolved": true
+    },
+    {
+      "asof": "2022-04-01",
+      "predicted_date": "2022-09-25",
+      "predicted_price": 16374,
+      "actual_low": 15760,
+      "actual_low_date": "2022-11-22",
+      "ratio_min_near_date": 0.475,
+      "resolved": true
+    },
+    {
+      "asof": "2022-05-01",
+      "predicted_date": "2022-09-30",
+      "predicted_price": 16206,
+      "actual_low": 15760,
+      "actual_low_date": "2022-11-22",
+      "ratio_min_near_date": 0.475,
+      "resolved": true
+    },
+    {
+      "asof": "2022-06-01",
+      "predicted_date": "2022-09-30",
+      "predicted_price": 16080,
+      "actual_low": 15760,
+      "actual_low_date": "2022-11-22",
+      "ratio_min_near_date": 0.475,
+      "resolved": true
+    },
+    {
+      "asof": "2022-07-01",
+      "predicted_date": "2022-09-30",
+      "predicted_price": 15513,
+      "actual_low": 15760,
+      "actual_low_date": "2022-11-22",
+      "ratio_min_near_date": 0.475,
+      "resolved": true
+    },
+    {
+      "asof": "2022-08-01",
+      "predicted_date": "2022-09-30",
+      "predicted_price": 15750,
+      "actual_low": 15760,
+      "actual_low_date": "2022-11-22",
+      "ratio_min_near_date": 0.475,
+      "resolved": true
+    },
+    {
+      "asof": "2022-09-01",
+      "predicted_date": "2022-09-30",
+      "predicted_price": 15807,
+      "actual_low": 15760,
+      "actual_low_date": "2022-11-22",
+      "ratio_min_near_date": 0.475,
+      "resolved": true
+    },
+    {
+      "asof": "2022-10-01",
+      "predicted_date": "expired (2022-09-30)"
+    },
+    {
+      "asof": "2022-11-01",
+      "predicted_date": "expired (2022-09-30)"
+    },
+    {
+      "asof": "2022-12-01",
+      "predicted_date": "expired (2022-09-30)"
+    },
+    {
+      "asof": "2023-01-01",
+      "predicted_date": "expired (2022-10-02)"
+    },
+    {
+      "asof": "2023-02-01",
+      "predicted_date": "expired (2022-10-02)"
+    },
+    {
+      "asof": "2023-03-01",
+      "predicted_date": "expired (2022-10-02)"
+    },
+    {
+      "asof": "2025-12-01",
+      "predicted_date": "2026-05-10",
+      "predicted_price": 36637,
+      "actual_low": 58532,
+      "actual_low_date": "2026-06-30",
+      "ratio_min_near_date": 0.645,
+      "resolved": true
+    },
+    {
+      "asof": "2026-01-01",
+      "predicted_date": "2026-05-10",
+      "predicted_price": 37958,
+      "actual_low": 58532,
+      "actual_low_date": "2026-06-30",
+      "ratio_min_near_date": 0.645,
+      "resolved": true
+    },
+    {
+      "asof": "2026-02-01",
+      "predicted_date": "2026-05-10",
+      "predicted_price": 38506,
+      "actual_low": 58532,
+      "actual_low_date": "2026-06-30",
+      "ratio_min_near_date": 0.645,
+      "resolved": true
+    },
+    {
+      "asof": "2026-03-01",
+      "predicted_date": "2026-05-10",
+      "predicted_price": 38537,
+      "actual_low": 58532,
+      "actual_low_date": "2026-06-30",
+      "ratio_min_near_date": 0.645,
+      "resolved": true
+    },
+    {
+      "asof": "2026-04-01",
+      "predicted_date": "2026-05-10",
+      "predicted_price": 39247,
+      "actual_low": 58532,
+      "actual_low_date": "2026-06-30",
+      "ratio_min_near_date": 0.645,
+      "resolved": true
+    },
+    {
+      "asof": "2026-05-01",
+      "predicted_date": "2026-05-10",
+      "predicted_price": 40029,
+      "actual_low": 58532,
+      "actual_low_date": "2026-06-30",
+      "ratio_min_near_date": 0.645,
+      "resolved": true
+    },
+    {
+      "asof": "2026-06-01",
+      "predicted_date": "expired (2026-05-10)"
+    },
+    {
+      "asof": "2026-07-01",
+      "predicted_date": "expired (2026-05-10)"
+    },
+    {
+      "asof": "2026-08-01",
+      "predicted_date": "expired (2026-05-10)"
+    },
+    {
+      "asof": "2026-09-01",
+      "predicted_date": "expired (2026-05-10)"
+    },
+    {
+      "asof": "2026-12-01",
+      "predicted_date": "2027-05-03",
+      "predicted_price": 24553,
+      "actual_low": 52761,
+      "actual_low_date": "2026-12-03",
+      "ratio_min_near_date": null,
+      "resolved": false
+    }
+  ]
+}
